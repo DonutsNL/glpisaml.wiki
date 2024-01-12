@@ -4,5 +4,22 @@ This page is intended as my personal idea scratchboard for plugin logic, structu
 
 
 ====
+Requirements:
+1. Use SAML2 because we dont want to support unsollicited authRequests.
+2. [We should understand SAML2](https://en.wikipedia.org/wiki/SAML_2.0)
+3. [Plugin should use PHP-SAML toolkit](https://github.com/SAML-Toolkits/php-saml): 
+4. The PHP-SAML toolkit should be easy to update (can we use composer?)
+5. Plugin should use PSR-4 autloading (composer)
+6. Plugin should use GLPI default objects where possible
+7. Plugin should apply type safety where possible
+8. Plugin should support multiple IDPs
+9. Plugin should allow users to config most aspects of the plugin behaviour
+10. Plugin should support the user with accessible meaningfull checks, logging, and feedback.
+11. Plugin should comply with IAAA concepts and compliance requirements (audit trailing)
+12.   - Should we create a SIEM API to allow SIEM to retrieve login activity metrics and ability to disable SAML login?
+13. Source code should follow SONAR LINT best practices where possible;
+14. Plugin should implement CORS;
+15. Plugin should remain free for use and easy to understand an maintain;
+
 
  
