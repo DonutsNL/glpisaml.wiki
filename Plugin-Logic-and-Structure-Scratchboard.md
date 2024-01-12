@@ -2,8 +2,7 @@ This page is intended as my personal idea scratchboard for plugin logic, structu
 
 💪 Have a great idea yourself, please leave a issue and lets get into contact.
 
-====
-Requirements:
+# Plugin requirements
 1. Use SAML2 because we dont want to support unsollicited authRequests.
 2. [We should understand SAML2](https://en.wikipedia.org/wiki/SAML_2.0)
 3. [Plugin should use PHP-SAML toolkit](https://github.com/SAML-Toolkits/php-saml): 
@@ -23,6 +22,11 @@ Requirements:
 17.   - Allow users to offer support via dedicated Discord channels?
 18. Plugin should allow user to configure 'excludes' on specific URLs for inventory, restapi and other servicecalls;
       - Introduce logging when bypasses are used for siem purposes;
+19. Plugin should use the GLPI migration logic;
+20. Plugin should perform extensive prerequisits checking
+21. Plugin should warn user when configured certificates are about to expire (default notifications?);
+22. Plugin should allow for Just in Time user creation and apply rules engine to populate user metadata;
+ 
 
  
 
