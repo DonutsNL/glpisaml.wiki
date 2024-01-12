@@ -2,7 +2,6 @@ This page is intended as my personal idea scratchboard for plugin logic, structu
 
 💪 Have a great idea yourself, please leave a issue and lets get into contact.
 
-
 ====
 Requirements:
 1. Use SAML2 because we dont want to support unsollicited authRequests.
@@ -20,6 +19,12 @@ Requirements:
 13. Source code should follow SONAR LINT best practices where possible;
 14. Plugin should implement CORS;
 15. Plugin should remain free for use and easy to understand an maintain;
+16. Plugin should be well documented in the GitHub Wiki
+17.     - Allow users to offer support via dedicated Discord channels?
+18. Plugin should allow user to configure 'excludes' on specific URLs for inventory, restapi and other servicecalls;
+        - Introduce logging when bypasses are used for siem purposes;
+
+ 
 
 
  
