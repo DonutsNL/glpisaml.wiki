@@ -26,6 +26,7 @@ This page is intended as my personal idea scratchboard for plugin logic, structu
 20. Plugin should perform extensive prerequisits checking
 21. Plugin should warn user when configured certificates are about to expire (default notifications?);
 22. Plugin should allow for Just in Time user creation and apply rules engine to populate user metadata;
+23. We should automate whats possible to improve overall usability and user comfort.
  
 
  
