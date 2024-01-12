@@ -20,9 +20,9 @@ Requirements:
 14. Plugin should implement CORS;
 15. Plugin should remain free for use and easy to understand an maintain;
 16. Plugin should be well documented in the GitHub Wiki
-17.     - Allow users to offer support via dedicated Discord channels?
+17.   - Allow users to offer support via dedicated Discord channels?
 18. Plugin should allow user to configure 'excludes' on specific URLs for inventory, restapi and other servicecalls;
-        - Introduce logging when bypasses are used for siem purposes;
+      - Introduce logging when bypasses are used for siem purposes;
 
  
 
