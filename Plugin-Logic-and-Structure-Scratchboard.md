@@ -28,6 +28,8 @@ This page is intended as my personal idea scratchboard for plugin logic, structu
 22. Plugin should allow for Just in Time user creation and apply rules engine to populate user metadata;
 23. We should automate whats possible to improve overall usability and user comfort.
  
+# Structure scetch
+![pluginstructure](https://github.com/DonutsNL/phpsaml2/assets/97617761/4e210340-5d82-41fd-8b98-938e2579f03f)
 
  
 
