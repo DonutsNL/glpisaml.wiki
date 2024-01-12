@@ -4,7 +4,7 @@ This page is intended as my personal idea scratchboard for plugin logic, structu
 
 # Plugin requirements
 1. Use SAML2 because we dont want to support unsollicited authRequests.
-2. [We should understand SAML2](https://en.wikipedia.org/wiki/SAML_2.0)
+2. [We should understand SAML2](https://en.wikipedia.org/wiki/SAML_2.0) and the plugin interface should help the user understand as well.
 3. [Plugin should use PHP-SAML toolkit](https://github.com/SAML-Toolkits/php-saml): 
 4. The PHP-SAML toolkit should be easy to update (can we use composer?)
 5. Plugin should use PSR-4 autloading (composer)
