@@ -29,7 +29,7 @@ This page is intended as my personal idea scratchboard for plugin logic, structu
 23. We should automate whats possible to improve overall usability and user comfort.
  
 # Structure scetch
-![pluginstructure](https://github.com/DonutsNL/phpsaml2/assets/97617761/65508fd9-9925-4efb-b1df-88baa5cd22f3)
+![pluginstructure](https://github.com/DonutsNL/phpsaml2/assets/97617761/85a60648-d77c-4b83-b458-e5b119a50107)
 
  
 
