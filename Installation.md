@@ -17,5 +17,5 @@ After that open the GLPI instance, login as administrator, navigate to `Setup =>
 
 ![image](https://github.com/DonutsNL/glpisaml/assets/97617761/284d3040-0302-4d2f-aadf-6cd941a4c3ca)
 
-
+The plugin will report the installation process in the installation popup. 
  
