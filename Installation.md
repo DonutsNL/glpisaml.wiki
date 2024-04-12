@@ -17,5 +17,14 @@ After that open the GLPI instance, login as administrator, navigate to `Setup =>
 
 ![image](https://github.com/DonutsNL/glpisaml/assets/97617761/284d3040-0302-4d2f-aadf-6cd941a4c3ca)
 
-The plugin will report the installation process in the installation popup. 
+The plugin will report the installation process in the installation popup. If the installation was successfull the plugin configuration options should become available in the GLPI menu.
+
+![image](https://github.com/DonutsNL/glpisaml/assets/97617761/da49c6e1-f35b-4455-8b4b-0e128e477272)
+
+# Advanced - IDP Templates
+GLPISAML is shipped with a configuration template. If you prefer `coded` configuration you can alter the template in the `PLUGIN_ROOT/src/Config/ConfigDefaultTpl.php` file. In the future we consider providing multiple templates for multiple 
+identity providers. The current template is focussed on Microsoft Entra. The template file is used with the `add` button in the `IdP configuration`.
+
+
+
  
