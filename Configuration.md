@@ -8,7 +8,9 @@ If the plugin is installed and activated succesfully the `Plugins => SAML ID Pro
 
 ![image](https://github.com/DonutsNL/glpisaml/assets/97617761/2648afaf-e166-459b-ab8c-ccf30283268b)
 
-Pressing the `Add [ + ]` button will create a new `prepopulated` configuration. This prepopulated config uses the `PLUGIN_ROOT/src/Config/ConfigDefaultTpl.php` to prepupulate the config. Eventhough this configuration passes all sanity checks, its details and certificates should not be used in production environments.
+Pressing the `Add [ + ]` button will create a new `prepopulated` configuration. This prepopulated config uses the `PLUGIN_ROOT/src/Config/ConfigDefaultTpl.php` to prepupulate the config. The default prefilled configuration passes all sanity checks, but its details and certificates should not be used in production environments.
+
+Using the default templates any new configuration is `disabled` by default and will not show up on the login page. This allows you to populate the configuration with the correct details. Again, do not use the provided certificates in a production environment. 
 
   
 
