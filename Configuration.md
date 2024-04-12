@@ -1,0 +1,17 @@
+# Multiple IDP support
+Each configured identity provider is shown with its own button on the default GLPI loginpage. This allows GLPISAML to support 'multiple' Identity providers to be configured. This feature allows you to provide SSO access for multiple customers using multiple identity sources. Be aware that Azure Entra `Guest` access via trusted tenants is currently not supported and will trigger an errormessage.
+
+# Adding a new IDP
+First you need to have the `Setup => setup::read and Setup => setup::update` permissions assigned to your active profile. Sadly GLPI does currently not provide an easy way to add tailored permissions. As a work arround 'create, delete and purge` permissions are currently linked to the `setup::update` permission. 
+
+If the plugin is installed and activated succesfully the `Plugins => SAML ID Providers` menu button should become available. Navigate to the `SAML ID Providers` menu and click the `Add [ + ]` button.
+
+![image](https://github.com/DonutsNL/glpisaml/assets/97617761/2648afaf-e166-459b-ab8c-ccf30283268b)
+
+Pressing the `Add [ + ]` button will create a new `prepopulated` configuration. This prepopulated config uses the `PLUGIN_ROOT/src/Config/ConfigDefaultTpl.php` to prepupulate the config. Eventhough this configuration passes all sanity checks, its details and certificates should not be used in production environments.
+
+  
+
+
+
+
