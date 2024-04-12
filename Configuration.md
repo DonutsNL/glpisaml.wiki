@@ -12,7 +12,8 @@ Pressing the `Add [ + ]` button will create a new `prepopulated` configuration. 
 
 Using the default templates any new configuration is `disabled` by default and will not show up on the login page. This allows you to populate the configuration with the correct details. 
 
-If you need more information about the various PHPSAML configuration options then simply enable the `debug` toggle. This will provide more contextual information about the configuration options. 
+If you need more information about the various PHPSAML configuration options then simply enable the `debug` toggle and save the config. This will provide more contextual information about the configuration options.
+![image](https://github.com/DonutsNL/glpisaml/assets/97617761/3d6aa087-c14d-4b86-9a98-78b3bb897c9b)
 
 Again, do not use the provided certificates in a production environment. 
 `https://github.com/DonutsNL/glpisaml/blob/main/tests/generateCert.sh` 
