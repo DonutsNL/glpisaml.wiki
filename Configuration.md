@@ -12,7 +12,7 @@ Pressing the `Add [ + ]` button will create a new `prepopulated` configuration. 
 
 
 # SAML settings
-Most of the configuration settings are default to the `ONELOGIN PHPSAML` toolkit. The details of these configuration options can be found in their repository here: https://github.com/SAML-Toolkits/php-saml. If you need more information about the various PHPSAML configuration options without visiting the One Login repository, then simply enable the `debug` toggle and save the config. This will provide the same contextual information about the various configuration options.
+Most of the configuration settings are default to the `ONELOGIN PHPSAML` toolkit. More information about these configuration options can be found in the ONELOGIN SAML Toolkit repository. The repository can be found here: https://github.com/SAML-Toolkits/php-saml. If you want this information without visiting the One Login repository, then simply enable the `debug` toggle and save the config. This will provide the same contextual information about the various configuration options in the configuration screen. Be sure to disable the debug option if you finished.
 ![image](https://github.com/DonutsNL/glpisaml/assets/97617761/3d6aa087-c14d-4b86-9a98-78b3bb897c9b) 
 
 # Is active
