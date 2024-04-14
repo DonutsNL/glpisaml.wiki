@@ -31,6 +31,12 @@ The meta service provider URL currently is not yet implemented and available. We
 # Proxy settings
 If your GLPI instance is behind a proxy you need to toggle the 'Proxied' configuration option. This will instruct the PHPSAML toolkit to look for X_FORWARDED headers to validate the SamlResponse source. Be aware that this does not update the HTML schema (https -> http -> https). If the internal schema from your proxy to glpi is http while the external urls schema is https, this will cause validation errors if the `strict` configuration option is enabled. The best solution for this issue is to enable the https schema internally as well (this is always the best practice). We do not recommend disabling the `strict` property in production environments. For additional information about the `proxy` and `strict` settings see the PHPSAML documentation found here: https://github.com/SAML-Toolkits/php-saml
 
+#Enforced (not yet implemented)
+The `enforced` option is a placeholder and not yet implemented. This feature is still in consideration. If implemented in the future, the `enforce` option will force the plugin to replace the default login page with a page that only allows SSO login, basically disabling the default GLPI (local) login and preventing bruteforce login attempts. In Derricks implementation we where considering a 'configurable' bypass key that would allow for administrative access using the default GLPI login where the key could not be guessed by an attacker still preventing brute force login attacks.
+
+#Userdomain (not yet implemented)
+The `userdomain` option is a placeholder. This configuration option will be used in the future to 'capture' the user domain from the default username login prompt. If the domain matches the IDP the plugin will trigger the SAML login. This acts as a replacement for the loginbuttons. The issue with login buttons is that they by design share information about the linked IDPs or serviced customers. Information that you might want to keep 'secret' for the broader public. If implemented, configuring this property should 'hide' the default login button. Login is then a matter of providing a username with the configured domain. i.e. username: username@idp_enabled_domain.tld. With the enforced option enabled, the replacement loginscreen will only show a 'username' field.
+
 
 
 
