@@ -10,11 +10,15 @@ If the plugin is installed and activated succesfully the `Plugins => SAML ID Pro
 
 Pressing the `Add [ + ]` button will create a new `prepopulated` configuration. This prepopulated config uses the `PLUGIN_ROOT/src/Config/ConfigDefaultTpl.php` to prepupulate the config. The default prefilled configuration passes all sanity checks, but its details and certificates should not be used in production environments.
 
+
+# SAML settings
+Most of the configuration settings are default to the `ONELOGIN PHPSAML` toolkit. The details of these configuration options can be found in their repository here: https://github.com/SAML-Toolkits/php-saml. If you need more information about the various PHPSAML configuration options without visiting the One Login repository, then simply enable the `debug` toggle and save the config. This will provide the same contextual information about the various configuration options.
+![image](https://github.com/DonutsNL/glpisaml/assets/97617761/3d6aa087-c14d-4b86-9a98-78b3bb897c9b) 
+
 # Is active
 Using the default templates any new configuration is set `disabled` by default and will not show up on the login page. This allows you to populate the configuration with the correct details before making it available for usage. If there is an issue you can always disable a Idp using the config. Disabling the config will remove the button from the login page. 
 
-If you need more information about the various PHPSAML configuration options then simply enable the `debug` toggle and save the config. This will provide more contextual information about the configuration options.
-![image](https://github.com/DonutsNL/glpisaml/assets/97617761/3d6aa087-c14d-4b86-9a98-78b3bb897c9b)
+
 
 # Default service provider certificates
 **Do not use the provided 'withlove.from.donuts.nl' certificates in any production environment**. If you dont have any certificates, then use the provided 
