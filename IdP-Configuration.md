@@ -15,10 +15,12 @@ Pressing the `Add [ + ]` button will create a new `prepopulated` configuration. 
 Most of the configuration settings are default to the `ONELOGIN PHPSAML` toolkit. More information about these configuration options can be found in the ONELOGIN SAML Toolkit repository. The repository can be found here: https://github.com/SAML-Toolkits/php-saml. If you want this information without visiting the One Login repository, then simply enable the `debug` toggle and save the config. This will provide the same contextual information about the various configuration options in the configuration screen. Be sure to disable the debug option if you finished.
 ![image](https://github.com/DonutsNL/glpisaml/assets/97617761/3d6aa087-c14d-4b86-9a98-78b3bb897c9b) 
 
+# Login icon
+The login icon configuration contains one of the `free` font awsome icons. GLPI by default ships with the free font-awsome kit.  You can review the icon's here: https://fontawesome.com/search?m=free&o=r. Use the class=`CLASS` to point to the icon you want. This icon is shown in the login button on the login screen.
+![image](https://github.com/DonutsNL/glpisaml/assets/97617761/94b908fc-f0c9-4dd1-a837-767239063f85)
+
 # Is active
 Using the default templates any new configuration is set `disabled` by default and will not show up on the login page. This allows you to populate the configuration with the correct details before making it available for usage. If there is an issue you can always disable a Idp using the config. Disabling the config will remove the button from the login page. 
-
-
 
 # Default service provider certificates
 **Do not use the provided 'withlove.from.donuts.nl' certificates in any production environment**. If you dont have any certificates, then use the provided 
