@@ -16,8 +16,11 @@ If you need more information about the various PHPSAML configuration options the
 ![image](https://github.com/DonutsNL/glpisaml/assets/97617761/3d6aa087-c14d-4b86-9a98-78b3bb897c9b)
 
 # Default certificates
-Do not use the provided 'withlove.from.donuts.nl' certificates in any production environment. If you dont have any certificates, then use the provided 
+**Do not use the provided 'withlove.from.donuts.nl' certificates in any production environment**. If you dont have any certificates, then use the provided 
 `https://github.com/DonutsNL/glpisaml/blob/main/tests/generateCert.sh` to generate new ones. Make sure to remove the generated files from your environment afterwards. You might need to import the public certificate into you IDP manually as well, because we dont yet provide a meta service.
+
+# Assertion Service
+The IDP needs an assertion service link. The default acs link is `GLPI_ROOT/marketplace/glpisaml/front/acs.php`.
 
 
 
