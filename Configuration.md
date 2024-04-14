@@ -10,7 +10,7 @@ If the plugin is installed and activated succesfully the `Plugins => SAML ID Pro
 
 Pressing the `Add [ + ]` button will create a new `prepopulated` configuration. This prepopulated config uses the `PLUGIN_ROOT/src/Config/ConfigDefaultTpl.php` to prepupulate the config. The default prefilled configuration passes all sanity checks, but its details and certificates should not be used in production environments.
 
-# Enabled
+# Is active
 Using the default templates any new configuration is set `disabled` by default and will not show up on the login page. This allows you to populate the configuration with the correct details before making it available for usage. If there is an issue you can always disable a Idp using the config. Disabling the config will remove the button from the login page. 
 
 If you need more information about the various PHPSAML configuration options then simply enable the `debug` toggle and save the config. This will provide more contextual information about the configuration options.
