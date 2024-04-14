@@ -15,7 +15,7 @@ Using the default templates any new configuration is `disabled` by default and w
 If you need more information about the various PHPSAML configuration options then simply enable the `debug` toggle and save the config. This will provide more contextual information about the configuration options.
 ![image](https://github.com/DonutsNL/glpisaml/assets/97617761/3d6aa087-c14d-4b86-9a98-78b3bb897c9b)
 
-# Default certificates
+# Default service provider certificates
 **Do not use the provided 'withlove.from.donuts.nl' certificates in any production environment**. If you dont have any certificates, then use the provided 
 `https://github.com/DonutsNL/glpisaml/blob/main/tests/generateCert.sh` to generate new ones. Make sure to remove the generated files from your environment afterwards. You might need to import the public certificate into you IDP manually as well, because we dont yet provide a meta service.
 
@@ -27,6 +27,14 @@ The logoff functionality it not yet implemented. If an URL is required, use the 
 
 # IDP Meta service provider
 The meta service provider URL currently is not yet implemented and available. We might add meta support in the future. Currently you need to provide the certificate and meta information to your IDP manually.
+
+# Proxy settings
+If your GLPI instance is behind a proxy you need to toggle the 'Proxied' configuration option. This will instruct the PHPSAML toolkit to look for X_FORWARDED headers to validate the SamlResponse source. Be aware that this does not update the HTML schema (https -> http -> https). If the internal schema from your proxy to glpi is http while the external urls schema is https, this will cause validation errors if the `strict` config is enabled. The best solution is to enable the https schema internally as well (this is a best practice). We do not recommend disabling the `strict` property in production environments. For additional information also see the PHPSAML documentation found here: https://github.com/SAML-Toolkits/php-saml
+
+
+
+
+
 
 
 
