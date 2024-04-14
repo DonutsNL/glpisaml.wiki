@@ -16,7 +16,8 @@ Most of the configuration settings are default to the `ONELOGIN PHPSAML` toolkit
 ![image](https://github.com/DonutsNL/glpisaml/assets/97617761/3d6aa087-c14d-4b86-9a98-78b3bb897c9b) 
 
 # Login icon
-The login icon configuration contains one of the `free` font awsome icons. GLPI by default ships with the free font-awsome kit.  You can review the icon's here: https://fontawesome.com/search?m=free&o=r. Use the class=`CLASS` to point to the icon you want. This icon is shown in the login button on the login screen.
+The login icon configuration contains one of the `free` font awsome icons. GLPI by default ships with the free font-awsome kit.  You can review the icon's here: https://fontawesome.com/search?m=free&o=r. Use the class=`CLASS` to point to the icon you want. This icon is shown in the login button on the login screen. For example using: `fa-solid fa-face-smile` for the second button.
+
 ![image](https://github.com/DonutsNL/glpisaml/assets/97617761/94b908fc-f0c9-4dd1-a837-767239063f85)
 
 # Is active
