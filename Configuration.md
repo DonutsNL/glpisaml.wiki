@@ -19,8 +19,14 @@ If you need more information about the various PHPSAML configuration options the
 **Do not use the provided 'withlove.from.donuts.nl' certificates in any production environment**. If you dont have any certificates, then use the provided 
 `https://github.com/DonutsNL/glpisaml/blob/main/tests/generateCert.sh` to generate new ones. Make sure to remove the generated files from your environment afterwards. You might need to import the public certificate into you IDP manually as well, because we dont yet provide a meta service.
 
-# Assertion Service
-The IDP needs an assertion service link. The default acs link is `GLPI_ROOT/marketplace/glpisaml/front/acs.php`.
+# Assertion Consumer Service URL
+The IDP needs an assertion service link where the SamlResponse body wil be posted. The default acs link is: `GLPI_ROOT/marketplace/glpisaml/front/acs.php`.
+
+# IDP Logoff URL
+The logoff functionality it not yet implemented. If an URL is required, use the GLPI base url as a placeholder.
+
+# IDP Meta service provider
+The meta service provider URL currently is not yet implemented and available. We might add meta support in the future. Currently you need to provide the certificate and meta information to your IDP manually.
 
 
 
