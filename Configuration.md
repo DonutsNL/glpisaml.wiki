@@ -15,8 +15,14 @@ Using the default templates any new configuration is `disabled` by default and w
 If you need more information about the various PHPSAML configuration options then simply enable the `debug` toggle and save the config. This will provide more contextual information about the configuration options.
 ![image](https://github.com/DonutsNL/glpisaml/assets/97617761/3d6aa087-c14d-4b86-9a98-78b3bb897c9b)
 
-Again, do not use the provided certificates in a production environment. 
-`https://github.com/DonutsNL/glpisaml/blob/main/tests/generateCert.sh` 
+# Default certificates
+Do not use the provided 'withlove.from.donuts.nl' certificates in any production environment. If you dont have any certificates, then use the provided 
+`https://github.com/DonutsNL/glpisaml/blob/main/tests/generateCert.sh` to generate new ones. Make sure to remove the generated files from your environment afterwards. You might need to import the public certificate into you IDP manually as well, because we dont yet provide a meta service.
+
+
+
+
+
   
 
 
